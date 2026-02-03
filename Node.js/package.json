@@ -1,0 +1,15 @@
+{
+  "name": "sabir",
+  "version": "1.0.0",
+  "description": "wow version",
+  "license": "ISC",
+  "author": "sabirr",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
